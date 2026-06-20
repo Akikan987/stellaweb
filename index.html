@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stella — キャンパスライフを、ひとつに。</title>
+  <meta name="description" content="Stellaは学内向けのオールインワン・キャンパスアプリ。時間割の管理・共有、すれ違い通信、友達、SNS、フリマ、送金まで、学生生活をひとつにまとめます。" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="icon" type="image/svg+xml" href="assets/stella-bird.svg" />
+  <link rel="stylesheet" href="styles.css?v=3" />
+</head>
+<body>
+
+  <!-- ===== Header ===== -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#hero" class="brand" aria-label="Stella ホーム">
+        <img class="brand-mark" src="assets/stella-bird.svg" alt="" aria-hidden="true" width="32" height="32" />
+        <span class="brand-name">Stella</span>
+      </a>
+
+      <nav class="nav" id="primaryNav" aria-label="メインナビゲーション">
+        <a href="#features">機能</a>
+        <a href="#why">特長</a>
+        <a href="#flow">使い方</a>
+        <a href="#trust">安心の運用</a>
+        <a href="#faq">FAQ</a>
+        <a href="#members">メンバー</a>
+        <a href="#download" class="nav-cta">ダウンロード</a>
+      </nav>
+
+      <button class="nav-toggle" id="navToggle" aria-label="メニューを開く" aria-expanded="false" aria-controls="primaryNav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===== Hero ===== -->
+    <section class="hero" id="hero">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <span class="eyebrow">学内向けオールインワン・アプリ</span>
+          <h1>キャンパスライフを、<br /><span class="grad-text">ひとつに。</span></h1>
+          <p class="lead">
+            Stellaは学生生活のための学内アプリです。時間割の共有から、すれ違い通信、友達、SNS、フリマ、そして送金まで。
+            毎日の「ちょっと面倒」を、ひとつのアプリにまとめました。このサイトではアプリに関する情報をお届けします。
+          </p>
+          <div class="hero-actions">
+            <a href="#download" class="btn btn-primary">アプリを入手する</a>
+            <a href="#features" class="btn btn-ghost">機能を見る</a>
+          </div>
+          <ul class="hero-badges">
+            <li><strong>6</strong><span>つの機能をひとつに</span></li>
+            <li><strong>学内</strong><span>に最適化した導線</span></li>
+            <li><strong>無料</strong><span>ではじめられる</span></li>
+          </ul>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <div class="phone">
+            <div class="phone-notch"></div>
+            <div class="phone-screen">
+              <div class="app-statusbar"><span>9:41</span><span class="dots">●●●</span></div>
+              <div class="app-greet">
+                <p class="app-hello">こんにちは、青学生さん</p>
+                <div class="app-balance">
+                  <span class="bal-label">Stellaマネー残高</span>
+                  <span class="bal-amount">¥ 3,480</span>
+                  <button class="bal-charge">チャージ</button>
+                </div>
+              </div>
+              <div class="app-grid">
+                <div class="app-tile"><span class="ti">📅</span>時間割</div>
+                <div class="app-tile"><span class="ti">📡</span>すれ違い</div>
+                <div class="app-tile"><span class="ti">👥</span>友達</div>
+                <div class="app-tile"><span class="ti">💬</span>SNS</div>
+                <div class="app-tile"><span class="ti">🛍️</span>フリマ</div>
+                <div class="app-tile"><span class="ti">💸</span>送金</div>
+              </div>
+              <div class="app-feed">
+                <div class="feed-row"><span class="fav">M</span><div><b>みなと</b>から ¥500 が届きました<small>たった今</small></div></div>
+                <div class="feed-row"><span class="fav" style="--c:#3a8">R</span><div><b>りん</b>と時間割を共有中<small>2分前</small></div></div>
+              </div>
+            </div>
+          </div>
+          <div class="float-card fc1">📡 近くに 3人 とすれ違いました</div>
+          <div class="float-card fc2">📅 1限 休講のお知らせ</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Marquee ===== -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>時間割の管理・共有</span><span>•</span>
+        <span>すれ違い通信</span><span>•</span>
+        <span>友達機能</span><span>•</span>
+        <span>SNS</span><span>•</span>
+        <span>フリマ</span><span>•</span>
+        <span>送金（電子マネー）</span><span>•</span>
+        <span>時間割の管理・共有</span><span>•</span>
+        <span>すれ違い通信</span><span>•</span>
+        <span>友達機能</span><span>•</span>
+        <span>SNS</span><span>•</span>
+        <span>フリマ</span><span>•</span>
+        <span>送金（電子マネー）</span><span>•</span>
+      </div>
+    </div>
+
+    <!-- ===== Features ===== -->
+    <section class="section features" id="features">
+      <div class="container">
+        <header class="section-head">
+          <span class="section-tag">FEATURES</span>
+          <h2>学生生活に必要なもの、ぜんぶ入り。</h2>
+          <p>使う場面ごとにバラバラだったアプリを、Stellaがひとつにまとめます。</p>
+        </header>
+
+        <div class="feature-grid">
+          <article class="feature-card reveal">
+            <div class="feature-icon" style="--ic:#16a36a">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4M7 13h4M7 17h7"/></svg>
+            </div>
+            <h3>時間割の管理・共有</h3>
+            <p>自分の時間割を登録して、休講・教室変更もひと目で確認。友達と時間割を共有すれば、「次どこ？」「空きコマ合う？」がすぐ分かります。</p>
+            <ul class="feat-points"><li>休講・補講の通知</li><li>友達との時間割シェア</li><li>空きコマの自動マッチング</li></ul>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-icon" style="--ic:#0aa3a3">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12a7 7 0 0 1 7-7M5 12a7 7 0 0 0 7 7M12 5a7 7 0 0 1 7 7M12 19a7 7 0 0 0 7-7"/><circle cx="12" cy="12" r="1.6" fill="currentColor"/></svg>
+            </div>
+            <h3>すれ違い通信</h3>
+            <p>キャンパスを歩くだけで、近くにいるユーザーと自動でゆるくつながる。同じ授業・同じサークルの人との新しい出会いが生まれます。</p>
+            <ul class="feat-points"><li>近くのユーザーを自動検知</li><li>共通点（授業・学部）を表示</li><li>プライバシー設定も自由に</li></ul>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-icon" style="--ic:#16a36a">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 19a5.5 5.5 0 0 1 11 0"/><path d="M16 6.5a3 3 0 0 1 0 5.8M18 14a5 5 0 0 1 3 4.6"/></svg>
+            </div>
+            <h3>友達機能</h3>
+            <p>すれ違いや共通の授業から友達申請。つながった友達とは時間割やフリマ、送金がもっとスムーズに。学内のつながりが一覧で見えます。</p>
+            <ul class="feat-points"><li>友達申請・承認</li><li>共通の友達・授業を表示</li><li>グループ作成にも対応</li></ul>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-icon" style="--ic:#0aa3a3">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H9l-4 4V5Z"/><path d="M8 9.5h8M8 12.5h5"/></svg>
+            </div>
+            <h3>SNS機能</h3>
+            <p>学内だけのタイムライン。授業の感想、サークル募集、落とし物情報まで。同じキャンパスの「いま」がリアルタイムで流れます。</p>
+            <ul class="feat-points"><li>学内限定タイムライン</li><li>いいね・コメント・リポスト</li><li>サークル/イベント告知</li></ul>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-icon" style="--ic:#16a36a">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 7h14l-1 13H6L5 7Z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg>
+            </div>
+            <h3>フリマ機能</h3>
+            <p>使い終わった教科書や参考書を、学内のユーザーに譲ったり売ったり。直接手渡しできるから送料いらず。支払いはそのまま送金機能で完結。</p>
+            <ul class="feat-points"><li>教科書・備品の売買</li><li>学内手渡しで送料0円</li><li>アプリ内決済で安心</li></ul>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-icon" style="--ic:#0aa3a3">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="18" height="12" rx="2"/><path d="M3 10h18"/><circle cx="16.5" cy="14" r="1.3" fill="currentColor"/></svg>
+            </div>
+            <h3>送金機能<span class="tag-mini">電子マネー</span></h3>
+            <p>現金のやり取りはもう不要。割り勘やフリマの支払いを、アプリ内のStellaマネーでサッと送金。チャージしてQRで支払う電子決済にも対応します。</p>
+            <ul class="feat-points"><li>友達同士の送金・割り勘</li><li>残高チャージ＆QR決済</li><li>履歴で入出金を見える化</li></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Why ===== -->
+    <section class="section why" id="why">
+      <div class="container">
+        <header class="section-head">
+          <span class="section-tag">WHY STELLA</span>
+          <h2>「学内向け」だから、ちょうどいい。</h2>
+          <p>誰でも使える汎用アプリではなく、同じキャンパスの学生のために設計しています。</p>
+        </header>
+
+        <div class="why-grid">
+          <div class="why-card reveal">
+            <span class="why-num">01</span>
+            <h3>直感的な操作フロー</h3>
+            <p>よく使う機能をホームに集約し、初回利用でも迷いにくい画面遷移で設計しています。時間割も送金も、数タップで完結します。</p>
+          </div>
+          <div class="why-card reveal">
+            <span class="why-num">02</span>
+            <h3>学生同士の導線に最適化</h3>
+            <p>友達・すれ違い・送金が一本につながり、「会う・つながる・やり取りする」が最短で行えます。学内での目的に合わせた導線を用意しました。</p>
+          </div>
+          <div class="why-card reveal">
+            <span class="why-num">03</span>
+            <h3>段階的な安全性強化</h3>
+            <p>認証、履歴確認、問い合わせフローを公開し、運用面の透明性を高めています。送金やフリマも安心して使えるよう配慮しています。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Flow / Onboarding ===== -->
+    <section class="section flow" id="flow">
+      <div class="container">
+        <header class="section-head">
+          <span class="section-tag">GET STARTED</span>
+          <h2>はじめ方は、4ステップ。</h2>
+          <p>ダウンロードから最初の送金まで、数分で始められます。</p>
+        </header>
+
+        <ol class="flow-steps">
+          <li class="flow-step reveal">
+            <span class="step-no">01</span>
+            <h3>アプリ導入</h3>
+            <p>App Store / Google Play、またはTestFlightからStellaをインストールします。</p>
+          </li>
+          <li class="flow-step reveal">
+            <span class="step-no">02</span>
+            <h3>会員登録と初期設定</h3>
+            <p>学籍情報でアカウントを作成し、プロフィールと時間割を登録します。</p>
+          </li>
+          <li class="flow-step reveal">
+            <span class="step-no">03</span>
+            <h3>友達とつながる</h3>
+            <p>すれ違い通信や検索で友達を追加。時間割やSNSがもっと便利になります。</p>
+          </li>
+          <li class="flow-step reveal">
+            <span class="step-no">04</span>
+            <h3>チャージして送金・支払い</h3>
+            <p>Stellaマネーをチャージして、割り勘・フリマ・QR決済をアプリ内で完結。</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===== Trust ===== -->
+    <section class="section trust" id="trust">
+      <div class="container trust-inner">
+        <div class="trust-copy reveal">
+          <span class="section-tag light">TRUST &amp; OPERATIONS</span>
+          <h2>安心して使えるよう、運用を透明に。</h2>
+          <p>
+            利用ルール、問い合わせ導線、アクセス管理の方針を明示し、学内運用での透明性を高めます。
+            送金やフリマといったお金に関わる機能でも、履歴の確認やトラブル時の窓口をきちんと用意しています。
+          </p>
+          <ul class="trust-list">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>利用ルールと禁止事項を明示</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>送金・取引の履歴をいつでも確認</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>問い合わせ・通報フローを公開</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>プライバシーとアクセス管理の方針を整備</li>
+          </ul>
+        </div>
+        <div class="trust-stats reveal">
+          <div class="stat"><strong>100%</strong><span>キャッシュレスで完結</span></div>
+          <div class="stat"><strong>学内</strong><span>限定のクローズドな環境</span></div>
+          <div class="stat"><strong>24/7</strong><span>履歴・通知をいつでも</span></div>
+          <div class="stat"><strong>0円</strong><span>基本機能は無料</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== FAQ ===== -->
+    <section class="section faq" id="faq">
+      <div class="container">
+        <header class="section-head">
+          <span class="section-tag">FAQ</span>
+          <h2>よくある質問</h2>
+          <p>気になる点はこちらでご確認ください。</p>
+        </header>
+
+        <div class="faq-list">
+          <details class="faq-item reveal">
+            <summary>Stellaは誰でも使えますか？<span class="faq-mark" aria-hidden="true"></span></summary>
+            <div class="faq-body"><p>学内向けのアプリとして提供しています。会員登録時に学籍情報で確認を行うことで、同じキャンパスの学生同士が安心して使える環境を目指しています。</p></div>
+          </details>
+          <details class="faq-item reveal">
+            <summary>送金機能では現金を扱いますか？<span class="faq-mark" aria-hidden="true"></span></summary>
+            <div class="faq-body"><p>いいえ。送金はアプリ内のStellaマネー（電子マネー）で行います。現金の受け渡しは不要で、割り勘やフリマの支払いもアプリ内で完結します。</p></div>
+          </details>
+          <details class="faq-item reveal">
+            <summary>すれ違い通信は位置情報を常に共有しますか？<span class="faq-mark" aria-hidden="true"></span></summary>
+            <div class="faq-body"><p>正確な位置を公開することはありません。近くのユーザーとゆるくつながるための機能で、公開範囲やオン・オフはプロフィール設定から自由に変更できます。</p></div>
+          </details>
+          <details class="faq-item reveal">
+            <summary>時間割は友達全員に公開されますか？<span class="faq-mark" aria-hidden="true"></span></summary>
+            <div class="faq-body"><p>共有する相手は自分で選べます。特定の友達やグループにだけ共有することも、非公開にすることもできます。</p></div>
+          </details>
+          <details class="faq-item reveal">
+            <summary>フリマで購入したものはどう受け取りますか？<span class="faq-mark" aria-hidden="true"></span></summary>
+            <div class="faq-body"><p>学内のユーザー同士なので、基本は手渡しでの受け取りを想定しています。送料がかからず、支払いはそのままアプリ内の送金機能で完了できます。</p></div>
+          </details>
+          <details class="faq-item reveal">
+            <summary>利用にお金はかかりますか？<span class="faq-mark" aria-hidden="true"></span></summary>
+            <div class="faq-body"><p>基本機能は無料でご利用いただけます。送金・決済で使うStellaマネーは、必要な分だけチャージしてお使いいただけます。</p></div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Members ===== -->
+    <section class="section members" id="members">
+      <div class="container">
+        <header class="section-head">
+          <span class="section-tag">MEMBERS</span>
+          <h2>Azul</h2>
+          <p>AzulはStellaを運営する青学生チームです。学生生活を便利で楽しい体験にするため、開発と運用を行っています。</p>
+        </header>
+        <div class="member-grid">
+          <article class="member-card reveal">
+            <span class="member-avatar" style="--a:#16a36a">ウ</span>
+            <h3>ウンギ</h3>
+            <span class="member-role">リーダー。iOSアプリ開発、その他全般</span>
+            <p class="member-bio">すべての元凶。チーム一の甘党。</p>
+          </article>
+          <article class="member-card reveal">
+            <span class="member-avatar" style="--a:#0aa3a3">ナ</span>
+            <h3>ナオト</h3>
+            <span class="member-role">Android・Web開発統括</span>
+            <p class="member-bio">主にサイトの制作等をやっている。機械オタク</p>
+          </article>
+          <article class="member-card reveal">
+            <span class="member-avatar" style="--a:#3a8f5e">リ</span>
+            <h3>リサ</h3>
+            <span class="member-role">広報、交渉等</span>
+            <p class="member-bio">鋭意精進中。青祭をより楽しめますように</p>
+          </article>
+          <article class="member-card reveal">
+            <span class="member-avatar" style="--a:#0b6e4f">く</span>
+            <h3>くろむ</h3>
+            <span class="member-role">セキュリティリード</span>
+            <p class="member-bio">新参者です。よろしくお願いします。</p>
+          </article>
+          <article class="member-card reveal">
+            <span class="member-avatar" style="--a:#0a8a52">さ</span>
+            <h3>さと</h3>
+            <span class="member-role">開発アシスタント・グラフィックデザイン</span>
+            <p class="member-bio">新参者です。よろしくお願いします。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Download / CTA ===== -->
+    <section class="section download" id="download">
+      <div class="container">
+        <div class="cta-card reveal">
+          <div class="cta-glow" aria-hidden="true"></div>
+          <h2>キャンパスライフを、Stellaでひとつに。</h2>
+          <p>時間割も、つながりも、お金の勘定も。今日からはじめましょう。</p>
+          <div class="cta-actions">
+            <a href="https://testflight.apple.com/join/weuxb116" class="store-btn js-store-link" data-platform="ios" target="_blank" rel="noopener" aria-label="TestFlight（iOS ベータ版）を入手">
+              <img class="store-badge" src="assets/Download_on_the_App_Store_Badge_US-UK_RGB_blk_092917.svg" alt="" aria-hidden="true" height="52" />
+            </a>
+            <a href="https://play.google.com/store/apps/details?id=com.aoyamapay.android&pli=1" class="store-btn js-store-link" data-platform="android" target="_blank" rel="noopener" aria-label="Google Play（Android ベータ版）を入手">
+              <img class="store-badge" src="assets/GetItOnGooglePlay_Badge_Web_color_English.png" alt="" aria-hidden="true" height="52" />
+            </a>
+          </div>
+          <p class="cta-sub">※ 現在はテスト配信中（ベータ版）です。製品版ではないため、不具合が含まれる場合があります。</p>
+          <div class="cta-mini-actions">
+            <a href="#" class="mini-link">フィードバックを送る</a>
+            <a href="#" class="mini-link">Instagram</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand">
+          <img class="brand-mark" src="assets/stella-bird.svg" alt="" aria-hidden="true" width="32" height="32" />
+          <span class="brand-name">Stella</span>
+        </span>
+        <p>キャンパスライフを、ひとつに。<br />学内向けオールインワン・アプリ。</p>
+      </div>
+      <nav class="footer-nav" aria-label="フッターナビゲーション">
+        <div><h4>機能</h4><a href="#features">時間割</a><a href="#features">すれ違い通信</a><a href="#features">SNS / フリマ</a><a href="#features">送金</a></div>
+        <div><h4>サービス</h4><a href="#why">特長</a><a href="#flow">使い方</a><a href="#trust">安心の運用</a><a href="#faq">FAQ</a></div>
+        <div><h4>その他</h4><a href="#members">メンバー</a><a href="#download">ダウンロード</a><a href="terms.html">利用規約・プライバシー</a><a href="#">Instagram</a></div>
+      </nav>
+    </div>
+    <div class="container footer-bottom">
+      <small>&copy; 2026 Stella. このサイトはアプリ紹介を目的としたものです。</small>
+      <small>名称・デザインは開発中のため変更される場合があります。</small>
+    </div>
+  </footer>
+
+  <!-- ===== Beta warning modal ===== -->
+  <div class="modal" id="betaModal" role="dialog" aria-modal="true" aria-labelledby="betaModalTitle" aria-describedby="betaModalDesc" hidden>
+    <div class="modal-overlay" data-modal-close></div>
+    <div class="modal-card" role="document">
+      <span class="modal-badge">BETA</span>
+      <h3 id="betaModalTitle">テスト配信中のベータ版です</h3>
+      <p id="betaModalDesc">
+        これから開く <strong id="betaModalTarget">アプリ</strong> は、現在テスト段階（ベータ版）で配信されています。<br />
+        <strong>製品版（正式リリース版）ではありません。</strong>予告なく内容が変わったり、不具合が含まれる場合があります。ご了承のうえお進みください。
+      </p>
+      <div class="modal-actions">
+        <button type="button" class="btn btn-ghost" data-modal-close>キャンセル</button>
+        <a href="#" class="btn btn-primary" id="betaModalProceed" target="_blank" rel="noopener">同意して進む</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js?v=3"></script>
+</body>
+</html>

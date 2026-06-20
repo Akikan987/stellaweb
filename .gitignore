@@ -1,0 +1,6 @@
+# Local preview / tooling helpers
+.claude/
+
+# OS / editor
+Thumbs.db
+.DS_Store

@@ -1,0 +1,25 @@
+<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Stella">
+  <!-- body -->
+  <path d="M50 17
+           C71 17 85 31 85 52
+           C85 74 71 88 50 88
+           C29 88 15 73 15 52
+           C15 31 29 17 50 17 Z"
+        fill="#ffffff" stroke="#1f1f1f" stroke-width="4.2"
+        stroke-linejoin="round" stroke-linecap="round"/>
+  <!-- wing (brown) -->
+  <path d="M64 35 C79 37 85 49 79 61 C71 57 63 46 61 39 Z" fill="#6e5a4c"/>
+  <!-- tail -->
+  <g stroke="#1f1f1f" stroke-width="3.4" stroke-linecap="round">
+    <line x1="79" y1="71" x2="92" y2="73"/>
+    <line x1="78" y1="76" x2="90" y2="81"/>
+  </g>
+  <!-- cheeks -->
+  <ellipse cx="33" cy="56" rx="6.2" ry="4.2" fill="#f3acb7"/>
+  <ellipse cx="54" cy="53" rx="5" ry="3.4" fill="#f3acb7"/>
+  <!-- eyes -->
+  <circle cx="39" cy="47" r="2.9" fill="#1f1f1f"/>
+  <rect x="48.5" y="44.5" width="5" height="5" rx="1.4" fill="#1f1f1f"/>
+  <!-- beak -->
+  <path d="M43.5 53 l4 2.2 -4 1.4 z" fill="#1f1f1f"/>
+</svg>
